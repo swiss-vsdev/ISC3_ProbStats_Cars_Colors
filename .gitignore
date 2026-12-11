@@ -222,3 +222,5 @@ __marimo__/
 
 .venv/
 *.lock
+**/.DS_Store
+.DS_Store
